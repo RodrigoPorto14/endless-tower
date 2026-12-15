@@ -2,29 +2,98 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <title>Download — Endless Tower</title>
+    <meta name="description" content="Baixe grátis o Beta de Endless Tower para Windows.">
+    <meta name="theme-color" content="#07060b">
     <link rel="shortcut icon" href="imagens/favicon.ico" type="image/x-icon">
-    <title>Endless Tower</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Pixelify+Sans:wght@400;600;700&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
+    <div class="embers" aria-hidden="true"></div>
+
+    <header class="nav">
+        <div class="container">
+            <a class="brand" href="index.html" aria-label="Endless Tower — início">
+                <img src="imagens/favicon.ico" alt="">
+                <span>Endless Tower</span>
+            </a>
+            <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+            <ul class="nav-links" id="menu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="screenshots.html">Screenshots</a></li>
+                <li><a href="download.html" aria-current="page">Download</a></li>
+            </ul>
+        </div>
+    </header>
+
     <main>
-        <header>
-            <img src="imagens/header-1920.png" alt="Endless Tower">
-        </header>
-        <nav>
-            <a href="index.html">Início</a>
-            <a href="download.html"><strong>Download</strong></a>
-            <a href="screenshots.html">Screenshots</a>
-        </nav>
-        <section>
-            <p class='centro'>Endless Tower Beta</p>
-            <div class='div-button'>
-                <a class ='button' href="executavel/endless-tower-setup.zip" download="endless-tower-setup.zip" type="application/zip">Download</a>
+        <section class="page-hero">
+            <div class="container">
+                <span class="eyebrow reveal">Download</span>
+                <h1 class="section-title reveal" data-delay="1">Comece a <span class="gold">escalada</span></h1>
+                <p class="section-sub reveal" data-delay="2">O Beta é gratuito. Baixe, instale e encare o primeiro andar.</p>
+            </div>
+        </section>
+
+        <section class="section" style="padding-top: 20px">
+            <div class="container">
+                <div class="download-card reveal">
+                    <div class="download-art">
+                        <img src="imagens/screen1.png" alt="Entrada da torre">
+                    </div>
+                    <div class="download-info">
+                        <span class="tag" style="align-self: flex-start"><span class="dot"></span>Versão Beta</span>
+                        <h2>Endless Tower</h2>
+                        <p class="version">RPG de ação em pixel art</p>
+                        <ul class="specs">
+                            <li><span>Plataforma</span><span>Windows</span></li>
+                            <li><span>Arquivo</span><span>endless-tower-setup.zip</span></li>
+                            <li><span>Tamanho</span><span>86 MB</span></li>
+                            <li><span>Preço</span><span>Grátis</span></li>
+                        </ul>
+                        <a class="btn btn-primary btn-lg" href="executavel/endless-tower-setup.zip" download="endless-tower-setup.zip" type="application/zip">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+                            Baixar para Windows
+                        </a>
+                    </div>
+                </div>
+
+                <div class="steps">
+                    <div class="step reveal">
+                        <div class="step-n">01</div>
+                        <h3>Baixe</h3>
+                        <p>Clique no botão acima para baixar o arquivo <code>.zip</code>.</p>
+                    </div>
+                    <div class="step reveal" data-delay="1">
+                        <div class="step-n">02</div>
+                        <h3>Extraia e instale</h3>
+                        <p>Extraia o arquivo e execute o <code>endless-tower-setup.exe</code>.</p>
+                    </div>
+                    <div class="step reveal" data-delay="2">
+                        <div class="step-n">03</div>
+                        <h3>Suba a torre</h3>
+                        <p>Abra o jogo e descubra até qual andar você consegue chegar.</p>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
 
+    <footer class="footer">
+        <div class="container">
+            <a class="brand" href="index.html"><img src="imagens/favicon.ico" alt=""><span>Endless Tower</span></a>
+            <nav class="footer-links" aria-label="Rodapé">
+                <a href="index.html">Início</a>
+                <a href="screenshots.html">Screenshots</a>
+                <a href="download.html">Download</a>
+            </nav>
+            <span>© 2022 Endless Tower</span>
+        </div>
+    </footer>
 </body>
 </html>

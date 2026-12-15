@@ -2,34 +2,102 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <title>Screenshots — Endless Tower</title>
+    <meta name="description" content="Veja imagens de Endless Tower: exploração, chefões, habilidades e runas.">
+    <meta name="theme-color" content="#07060b">
     <link rel="shortcut icon" href="imagens/favicon.ico" type="image/x-icon">
-    <title>Endless Tower</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Pixelify+Sans:wght@400;600;700&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
+    <div class="embers" aria-hidden="true"></div>
+
+    <header class="nav">
+        <div class="container">
+            <a class="brand" href="index.html" aria-label="Endless Tower — início">
+                <img src="imagens/favicon.ico" alt="">
+                <span>Endless Tower</span>
+            </a>
+            <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+            <ul class="nav-links" id="menu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="screenshots.html" aria-current="page">Screenshots</a></li>
+                <li><a href="download.html">Download</a></li>
+                <li><a class="btn btn-primary btn-sm" href="download.html">Jogar grátis</a></li>
+            </ul>
+        </div>
+    </header>
+
     <main>
-        <header>
-            <img src="imagens/header-1920.png" alt="Endless Tower">
-        </header>
-        <nav>
-            <a href="index.html">Início</a>
-            <a href="download.html">Download</a>
-            <a href="screenshots.html"><strong>Screenshots</strong></a>
-        </nav>
-        <section>
-            <article>
-                <h1>Screenshots</h1>
-                <img src="imagens/screen1.png" alt="Entrada da Torre">
-                <img src="imagens/screen2.png" alt="Entrada da Torre">
-                <img src="imagens/screen3.png" alt="Entrada da Torre">
-                <img src="imagens/screen4.png" alt="Entrada da Torre">
-                <img src="imagens/screen5.png" alt="Entrada da Torre">
-                <img src="imagens/screen6.png" alt="Entrada da Torre">
-            </article>
+        <section class="page-hero">
+            <div class="container">
+                <span class="eyebrow reveal">Galeria</span>
+                <h1 class="section-title reveal" data-delay="1">Por dentro da <span class="gold">torre</span></h1>
+                <p class="section-sub reveal" data-delay="2">Clique em uma imagem para ampliar. Use as setas do teclado para navegar.</p>
+            </div>
+        </section>
+
+        <section class="section" style="padding-top: 20px">
+            <div class="container">
+                <div class="gallery">
+                    <figure class="shot big reveal" tabindex="0">
+                        <img src="imagens/screen1.png" alt="Entrada da torre" loading="lazy">
+                        <figcaption>Entrada da torre<small>Onde tudo começa</small></figcaption>
+                    </figure>
+                    <figure class="shot big reveal" data-delay="1" tabindex="0">
+                        <img src="imagens/screen3.png" alt="Batalha contra o chefão Gárgula" loading="lazy">
+                        <figcaption>Chefão: Gárgula<small>Velocidade, agilidade e estratégia</small></figcaption>
+                    </figure>
+                    <figure class="shot reveal" tabindex="0">
+                        <img src="imagens/screen2.png" alt="Exploração dos andares" loading="lazy">
+                        <figcaption>Exploração<small>Monstros em cada canto</small></figcaption>
+                    </figure>
+                    <figure class="shot reveal" data-delay="1" tabindex="0">
+                        <img src="imagens/screen4.png" alt="Combate corpo a corpo com a Gárgula" loading="lazy">
+                        <figcaption>Combate<small>Desvie e contra-ataque</small></figcaption>
+                    </figure>
+                    <figure class="shot reveal" data-delay="2" tabindex="0">
+                        <img src="imagens/screen5.png" alt="Árvore de habilidades" loading="lazy">
+                        <figcaption>Habilidades<small>Uma árvore para cada arma</small></figcaption>
+                    </figure>
+                    <figure class="shot big reveal" tabindex="0">
+                        <img src="imagens/screen6.png" alt="Sistema de runas" loading="lazy">
+                        <figcaption>Runas<small>Fortaleça seus atributos</small></figcaption>
+                    </figure>
+                    <div class="cta-banner gallery-cta reveal" data-delay="1">
+                        <h2>Curtiu?</h2>
+                        <p>O Beta é gratuito para Windows.</p>
+                        <a class="btn btn-primary" href="download.html">Baixar agora</a>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
 
+    <div class="lightbox" role="dialog" aria-modal="true" aria-label="Visualizador de imagens" aria-hidden="true">
+        <button class="lb-btn lb-close" aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        <button class="lb-btn lb-prev" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <figure>
+            <img src="" alt="">
+            <figcaption></figcaption>
+        </figure>
+        <button class="lb-btn lb-next" aria-label="Próxima"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <a class="brand" href="index.html"><img src="imagens/favicon.ico" alt=""><span>Endless Tower</span></a>
+            <nav class="footer-links" aria-label="Rodapé">
+                <a href="index.html">Início</a>
+                <a href="screenshots.html">Screenshots</a>
+                <a href="download.html">Download</a>
+            </nav>
+            <span>© 2022 Endless Tower</span>
+        </div>
+    </footer>
 </body>
 </html>

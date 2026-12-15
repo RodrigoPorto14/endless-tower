@@ -2,56 +2,234 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <title>Endless Tower — Suba a torre. Derrote os chefões.</title>
+    <meta name="description" content="Endless Tower é um RPG de ação em pixel art: explore uma torre gigante cheia de monstros, chefões, armadilhas e puzzles. Baixe o Beta grátis.">
+    <meta name="theme-color" content="#07060b">
+    <meta property="og:title" content="Endless Tower">
+    <meta property="og:description" content="Explore uma torre gigante cheia de monstros, chefões, armadilhas e puzzles.">
+    <meta property="og:image" content="imagens/screen3.png">
     <link rel="shortcut icon" href="imagens/favicon.ico" type="image/x-icon">
-    <title>Endless Tower</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Pixelify+Sans:wght@400;600;700&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
+    <div class="embers" aria-hidden="true"></div>
+
+    <header class="nav">
+        <div class="container">
+            <a class="brand" href="index.html" aria-label="Endless Tower — início">
+                <img src="imagens/favicon.ico" alt="">
+                <span>Endless Tower</span>
+            </a>
+            <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+            <ul class="nav-links" id="menu">
+                <li><a href="index.html" aria-current="page">Início</a></li>
+                <li><a href="screenshots.html">Screenshots</a></li>
+                <li><a href="download.html">Download</a></li>
+                <li><a class="btn btn-primary btn-sm" href="download.html">Jogar grátis</a></li>
+            </ul>
+        </div>
+    </header>
+
     <main>
-        <header>
-            <img src="imagens/header-1920.png" alt="Endless Tower">
-        </header>
-        <nav>
-            <a href="index.html"><strong>Início</strong></a>
-            <a href="download.html">Download</a>
-            <a href="screenshots.html">Screenshots</a>
-        </nav>
-        <section>
-            <div class='video'><iframe width="560" height="315" src="https://www.youtube.com/embed/tnz1MzQhIPE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-            <article>
-                <h1>Endless Tower</h1>
-                <p>  Explore uma gigante torre recheada de monstros, chefões, armadilhas e puzzles. Passe por todos andares desviando de ataques e contra-atacando com combos de ataques e habilidades incríveis.</p>
-                <p>Derrote os chefões em batalhas super emocionantes que exigem muita velocidade, agilidade e estratégia. Além de abrir vários baús com drops de equipamentos e runas aleatórios para construir seu personagem da forma que quiser, combinando armas, equipamentos, habilidades e runas. </p>
-            </article>
-            <article>
-                <h1>Recursos (Beta)</h1>
-                <ul>
-                    <li>🛡️ Mais de 30 equipamentos com 3 níveis de raridade cada (Comum, Raro e Lendário).</li>
-                    <li>&#x1FA84 Mais de 50 habilidades, contendo ativas e passivas.</li>
-                    <li>&#x1F480 15 andares com 3 chefões e mais de 10 monstros diferentes.</li>
-                    <li>&#x1F9E9 Vários puzzles e armadilhas.</li>
-                    <li>&#x1FA84 Sistema de habilidades completo com combos de diferentes armas.</li>
-                    <li>&#x1F528 Sistema de forja para aprimoramento e venda de equipamento.</li>
-                    <li>&#x1F48E Sistema de runas estratégico para fortalecer atributos.</li> 
-                </ul>
-            </article>
-            <article>
-                <h1>Novos recursos para v1.0</h1>
-                <ul>
-                    <li>🛡️ + Equipamentos.</li>
-                    <li>&#x1FA84 + Habilidades.</li>
-                    <li>&#x1F480 + Andares, chefões e monstros.</li>
-                    <li>&#x1F9E9 + Puzzles e armadilhas.</li>
-                    <li>&#x2753 Andares dos monstros gerados aleatoriamente.</li>
-                    <li>&#x1F4D6 História do jogo.</li>
-                    <li>&#x1F3A8 Aprimorar visual.</li>
-                    <li>&#x1F4A1 Feedback do Beta.</li> 
-                </ul>
-            </article>
+        <!-- HERO -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-copy">
+                    <span class="tag reveal"><span class="dot"></span>Beta disponível · Grátis</span>
+                    <h1 class="logo-title reveal" data-delay="1">Endless<br>Tower</h1>
+                    <p class="lead reveal" data-delay="2">
+                        Suba uma <strong>torre gigante</strong> recheada de monstros, chefões, armadilhas e puzzles.
+                        Desvie, contra-ataque e monte o seu herói do seu jeito.
+                    </p>
+                    <div class="cta-row reveal" data-delay="3">
+                        <a class="btn btn-primary btn-lg" href="download.html">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+                            Baixar o Beta
+                        </a>
+                        <a class="btn btn-ghost btn-lg" href="#trailer">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+                            Ver trailer
+                        </a>
+                    </div>
+                    <div class="meta reveal" data-delay="3">
+                        <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5l7-1v7H3v-6zm8-1.1L21 3v8.5H11V4.4zM3 12.5h7v7l-7-1v-6zm8 0h10V21l-10-1.4v-7.1z"/></svg>Windows</span>
+                        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Ação · RPG · Pixel art</span>
+                    </div>
+                </div>
+
+                <div class="hero-art reveal" data-delay="2">
+                    <div class="frame">
+                        <img src="imagens/screen3.png" alt="Batalha contra o chefão Gárgula" width="681" height="552">
+                        <div class="hud" aria-hidden="true">
+                            <div class="hud-label"><span>☠ Chefão</span><b>Gárgula</b></div>
+                            <div class="bar"><i></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STATS -->
+        <div class="container">
+            <div class="stats reveal">
+                <div class="stat"><div class="stat-num" data-count="30" data-suffix="+">30+</div><div class="stat-label">Equipamentos</div></div>
+                <div class="stat"><div class="stat-num" data-count="50" data-suffix="+">50+</div><div class="stat-label">Habilidades</div></div>
+                <div class="stat"><div class="stat-num" data-count="15">15</div><div class="stat-label">Andares</div></div>
+                <div class="stat"><div class="stat-num" data-count="3">3</div><div class="stat-label">Chefões épicos</div></div>
+            </div>
+        </div>
+
+        <!-- ABOUT + TRAILER -->
+        <section class="section" id="trailer">
+            <div class="container about">
+                <div class="reveal">
+                    <span class="eyebrow">O jogo</span>
+                    <h2 class="section-title">Cada andar é um <span class="gold">novo desafio</span></h2>
+                    <p>
+                        Explore uma gigante torre recheada de monstros, chefões, armadilhas e puzzles. Passe por todos os
+                        andares <strong>desviando de ataques</strong> e contra-atacando com <strong>combos de ataques e habilidades</strong> incríveis.
+                    </p>
+                    <p>
+                        Derrote os chefões em batalhas super emocionantes que exigem velocidade, agilidade e estratégia.
+                        Abra baús com <strong>drops aleatórios</strong> de equipamentos e runas e construa seu personagem
+                        do jeito que quiser.
+                    </p>
+                </div>
+                <div class="video reveal" data-delay="1">
+                    <iframe src="https://www.youtube-nocookie.com/embed/tnz1MzQhIPE" title="Trailer de Endless Tower" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+        </section>
+
+        <div class="container"><div class="divider"></div></div>
+
+        <!-- FEATURES -->
+        <section class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">Recursos do Beta</span>
+                    <h2 class="section-title">Monte o seu <span class="gold">build perfeito</span></h2>
+                    <p class="section-sub">Combine armas, equipamentos, habilidades e runas. Não existem dois heróis iguais.</p>
+                </div>
+
+                <div class="grid-features">
+                    <article class="card wide reveal">
+                        <div class="card-body">
+                            <div>
+                                <div class="card-icon" style="--c: rgba(168, 85, 247, .15)">🪄</div>
+                                <h3>Mais de 50 habilidades</h3>
+                                <p>Ativas e passivas, com um sistema completo de combos entre diferentes armas. Evolua sua árvore e descubra sinergias devastadoras.</p>
+                            </div>
+                            <img src="imagens/screen5.png" alt="Árvore de habilidades por arma" loading="lazy">
+                        </div>
+                    </article>
+                    <article class="card reveal" data-delay="1">
+                        <div class="card-icon" style="--c: rgba(78, 168, 255, .15)">🛡️</div>
+                        <h3>30+ equipamentos</h3>
+                        <p>Três níveis de raridade para cada item: Comum, Raro e Lendário.</p>
+                    </article>
+                    <article class="card reveal">
+                        <div class="card-icon" style="--c: rgba(255, 77, 94, .15)">💀</div>
+                        <h3>15 andares, 3 chefões</h3>
+                        <p>Mais de 10 tipos de monstros guardando cada andar da torre.</p>
+                    </article>
+                    <article class="card reveal" data-delay="1">
+                        <div class="card-icon" style="--c: rgba(34, 197, 94, .15)">🧩</div>
+                        <h3>Puzzles e armadilhas</h3>
+                        <p>Nem tudo se resolve na espada. Use a cabeça para avançar.</p>
+                    </article>
+                    <article class="card reveal" data-delay="2">
+                        <div class="card-icon" style="--c: rgba(255, 122, 47, .15)">🔨</div>
+                        <h3>Forja</h3>
+                        <p>Aprimore seus equipamentos favoritos ou venda o que não serve.</p>
+                    </article>
+                    <article class="card wide reveal">
+                        <div class="card-body">
+                            <div>
+                                <div class="card-icon" style="--c: rgba(222, 186, 89, .15)">💎</div>
+                                <h3>Runas estratégicas</h3>
+                                <p>Encaixe runas para fortalecer Constituição, Poder e Destreza. Cada conexão conta.</p>
+                            </div>
+                            <img src="imagens/screen6.png" alt="Sistema de runas" loading="lazy">
+                        </div>
+                    </article>
+                    <article class="card reveal" data-delay="1">
+                        <div class="card-icon" style="--c: rgba(236, 72, 153, .15)">🎁</div>
+                        <h3>Baús e drops</h3>
+                        <p>Equipamentos e runas aleatórios em cada baú. Sempre vale abrir mais um.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ROADMAP -->
+        <section class="section" style="padding-top: 0">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">Roadmap</span>
+                    <h2 class="section-title">A torre <span class="gold">não para de crescer</span></h2>
+                    <p class="section-sub">O que já está no Beta e o que vem na versão 1.0.</p>
+                </div>
+
+                <div class="roadmap">
+                    <div class="phase current reveal">
+                        <div class="phase-head"><h3>Beta</h3><span class="badge">Disponível</span></div>
+                        <ul class="checklist">
+                            <li>30+ equipamentos com 3 raridades</li>
+                            <li>50+ habilidades ativas e passivas</li>
+                            <li>15 andares, 3 chefões e 10+ monstros</li>
+                            <li>Puzzles e armadilhas</li>
+                            <li>Combos entre diferentes armas</li>
+                            <li>Sistema de forja</li>
+                            <li>Sistema de runas</li>
+                        </ul>
+                    </div>
+                    <div class="phase reveal" data-delay="1">
+                        <div class="phase-head"><h3>Versão 1.0</h3><span class="badge">Em breve</span></div>
+                        <ul class="checklist">
+                            <li>Mais equipamentos e habilidades</li>
+                            <li>Mais andares, chefões e monstros</li>
+                            <li>Mais puzzles e armadilhas</li>
+                            <li>Andares de monstros gerados aleatoriamente</li>
+                            <li>História do jogo</li>
+                            <li>Visual aprimorado</li>
+                            <li>Melhorias com o feedback do Beta</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section" style="padding-top: 0">
+            <div class="container">
+                <div class="cta-banner reveal">
+                    <h2>A torre te espera</h2>
+                    <p>Baixe o Beta gratuitamente e veja até onde você consegue subir.</p>
+                    <a class="btn btn-primary btn-lg" href="download.html">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+                        Baixar agora
+                    </a>
+                </div>
+            </div>
         </section>
     </main>
 
+    <footer class="footer">
+        <div class="container">
+            <a class="brand" href="index.html"><img src="imagens/favicon.ico" alt=""><span>Endless Tower</span></a>
+            <nav class="footer-links" aria-label="Rodapé">
+                <a href="index.html">Início</a>
+                <a href="screenshots.html">Screenshots</a>
+                <a href="download.html">Download</a>
+            </nav>
+            <span>© 2022 Endless Tower</span>
+        </div>
+    </footer>
 </body>
 </html>
